@@ -1,0 +1,17 @@
+{
+  "name": "nebula-hugo",
+  "description": "personal blog theme for hugo",
+  "version": "1.2.2",
+  "license": "UNLICENSED",
+  "author": "gethugothemes",
+  "scripts": {
+    "dev": "cd exampleSite && hugo server --themesDir ../..",
+    "build": "cd exampleSite && hugo --themesDir ../.. --gc --minify --templateMetrics --templateMetricsHints --forceSyncStatic",
+    "vercel-build": "./vercel-build.sh",
+    "preview": "cd exampleSite && hugo server  --themesDir ../.. --disableFastRender --navigateToChanged --templateMetrics --templateMetricsHints --watch --forceSyncStatic -e production --minify"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.2",
+    "prettier-plugin-go-template": "0.0.15"
+  }
+}
